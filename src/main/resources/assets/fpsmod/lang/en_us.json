@@ -1,0 +1,7 @@
+{
+  "fpsmod.title": "Simple FPS Settings",
+  "fpsmod.enabled": "Counter: %s",
+  "fpsmod.background": "Background: %s",
+  "fpsmod.reset": "Reset position",
+  "fpsmod.hint": "To move the counter, open chat and drag it"
+}

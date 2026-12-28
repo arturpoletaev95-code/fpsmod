@@ -1,0 +1,7 @@
+{
+  "fpsmod.title": "Настройки Simple FPS",
+  "fpsmod.enabled": "Счётчик: %s",
+  "fpsmod.background": "Фон: %s",
+  "fpsmod.reset": "Сбросить позицию",
+  "fpsmod.hint": "Чтобы передвинуть счётчик, откройте чат и тяните мышью"
+}

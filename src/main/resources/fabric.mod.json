@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsmod",
+  "version": "${version}",
+  "name": "Simple FPS",
+  "description": "FPS-счётчик, который можно перетаскивать при открытом чате.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.fpsmod.FpsMod"],
+    "modmenu": ["com.example.fpsmod.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
